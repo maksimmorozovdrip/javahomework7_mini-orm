@@ -18,7 +18,7 @@ public class Student {
 
     @Column
     private double grade;
-
+//comment
     @Column
     private LocalDate enrollmentDate;
 
